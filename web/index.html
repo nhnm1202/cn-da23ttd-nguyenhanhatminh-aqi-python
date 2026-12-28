@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="vi">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dự báo chất lượng không khí California</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+
+<header>
+  <h1>Dự báo chất lượng không khí California</h1>
+  <nav role="tablist" aria-label="Các phần của trang">
+    <button role="tab" id="nut-ngay" aria-controls="phan-ngay" aria-selected="true">Xem một ngày</button>
+    <button role="tab" id="nut-nhap" aria-controls="phan-nhap" aria-selected="false">Tự nhập số</button>
+    <button role="tab" id="nut-nam" aria-controls="phan-nam" aria-selected="false">Kết quả cả năm</button>
+  </nav>
+</header>
+
+<main>
+  <section id="phan-ngay" role="tabpanel" aria-labelledby="nut-ngay">
+    <form id="bieu-mau">
+      <label>County <select id="county"></select></label>
+      <label>Ngày cần dự báo <input id="ngay" inputmode="numeric" placeholder="01/07/2025" value="01/01/2025" maxlength="10" autocomplete="off"></label>
+      <button class="chinh">Dự báo</button>
+    </form>
+    <p class="vi-du">Ví dụ:
+      <button data-vd="043 01/01/2025">Mariposa, ngày ổn định</button>
+      <button data-vd="067 01/07/2025">Sacramento, mô hình đoán tốt</button>
+      <button data-vd="037 07/01/2025">Los Angeles, ô nhiễm tăng vọt</button>
+      <button data-vd="103 06/02/2025">Tehama, lỗi của mô hình</button>
+      <button data-vd="055 01/01/2025">Napa, thiếu dữ liệu</button>
+    </p>
+    <p id="bao-ngay" class="bao" role="status"></p>
+    <div id="kq-ngay" hidden>
+      <h2 id="ten-ngay"></h2>
+      <div class="bieu-do" id="do-thi-ngay"></div>
+      <div class="hang-nut" id="hang-dap-an"><button id="mo-dap-an" class="chinh">Mở đáp án</button><p id="dap-an" role="status">Xem dự báo trước, rồi mở đáp án để biết mô hình đúng hay sai.</p></div>
+      <div class="hai-cot">
+        <div>
+          <h3>Mô hình được biết gì</h3>
+          <div id="dau-vao-ngay"></div>
+        </div>
+        <div>
+          <h3>Các cách dự báo</h3>
+          <div id="bang-ngay"></div>
+        </div>
+      </div>
+      <h3>T1 (mô hình đoán mức) tính khả năng của từng mức</h3>
+      <div id="xac-suat-ngay"></div>
+    </div>
+  </section>
+
+  <section id="phan-nhap" role="tabpanel" aria-labelledby="nut-nhap" hidden>
+    <h2>Kéo các điểm để đổi AQI, mô hình dự báo lại ngay</h2>
+    <p class="vi-du">Bắt đầu từ:
+      <button data-nhap="44,41,41,38,38,38,44">Bảy ngày ở Mariposa</button>
+      <button data-nhap="57,67,64,38,16,10,7">Bảy ngày ở Tehama</button>
+      <button data-nhap="98,120,135,150,162,170,180">Ô nhiễm tăng dần</button>
+      <button data-nhap="180,170,150,120,90,70,50">Không khí sạch dần</button>
+    </p>
+    <div class="bieu-do" id="do-thi-nhap"></div>
+    <div id="o-nhap" class="o-nhap"></div>
+    <p id="bao-nhap" class="bao" role="status"></p>
+    <div class="hai-cot">
+      <div><h3>Bảy số được rút thành hai số</h3><div id="dau-vao-nhap"></div></div>
+      <div><h3>Các cách dự báo</h3><div id="bang-nhap"></div></div>
+    </div>
+    <h3>T1 (mô hình đoán mức) tính khả năng của từng mức</h3>
+    <div id="xac-suat-nhap"></div>
+  </section>
+
+  <section id="phan-nam" role="tabpanel" aria-labelledby="nut-nam" hidden>
+    <h2 id="tieu-de-nam">Kết quả trên năm 2025</h2>
+    <div class="hai-cot">
+      <div><h3>Đoán điểm AQI</h3><div id="nam-diem"></div><p class="chu-thich" id="nam-them"></p></div>
+      <div><h3>Đoán mức</h3><div id="nam-muc"></div></div>
+    </div>
+    <h3>Mô hình giúp ích khi nào</h3>
+    <p class="chu-thich">Sai số trung bình của mỗi cách, chia theo AQI đã thay đổi bao nhiêu điểm trong hai ngày. Cột càng thấp càng tốt.</p>
+    <div class="bieu-do" id="cot-thay-doi"></div>
+    <h3>Mỗi mức đoán đúng tới đâu</h3>
+    <p class="chu-thich">F1 của từng mức, từ 0 đến 1. Cột càng cao càng tốt.</p>
+    <div class="bieu-do" id="cot-f1"></div>
+  </section>
+</main>
+<footer>Dữ liệu AQI theo ngày của EPA, 2021–2025. Mô hình học năm 2021–2023, nên đây là mô phỏng trên năm 2025, không phải dự báo cho hôm nay.</footer>
+<div id="chi-dan" role="tooltip" hidden></div>
+<script src="app.js"></script>
+</html>

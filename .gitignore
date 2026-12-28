@@ -1,0 +1,7 @@
+# Python kèm sẵn cho Windows, gần 200 MB. Xem README để cài bằng pip.
+runtime/
+
+# Tệp tạm
+__pycache__/
+*.pyc
+~$*

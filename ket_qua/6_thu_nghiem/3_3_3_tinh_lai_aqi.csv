@@ -1,0 +1,53 @@
+﻿county,ngay,chat,nong_do,tram,aqi_trong_tep,aqi_tinh_lai
+Inyo,2021-10-11,PM10,656,Coso Junction,558,558
+Kings,2021-10-11,PM10,770,Santa Rosa Rancheria,685,685
+Mono,2021-03-06,PM10,1230,Mono Shore,1196,1196
+Mono,2021-04-05,PM10,750,Mono Shore,662,662
+Mono,2021-04-13,PM10,2827,Mono Shore,2971,2971
+Placer,2021-08-23,PM2.5,421.9,Tahoe City-Fairway Drive,692,692
+Plumas,2021-08-07,PM2.5,349.2,Portola,547,547
+Plumas,2021-08-11,PM2.5,375.4,Chester-222 First Ave,600,600
+Plumas,2021-08-12,PM2.5,402.9,Chester-222 First Ave,654,654
+Trinity,2021-08-05,PM2.5,408.7,Weaverville-Courthouse,666,666
+Trinity,2021-08-06,PM2.5,632,Weaverville-Courthouse,1111,1111
+Trinity,2021-08-07,PM2.5,685.5,Weaverville-Courthouse,1217,1217
+Trinity,2021-08-08,PM2.5,488.2,Weaverville-Courthouse,824,824
+Trinity,2021-08-11,PM2.5,439.7,Weaverville-Courthouse,728,728
+Trinity,2021-08-12,PM2.5,491,Weaverville-Courthouse,830,830
+Trinity,2021-08-13,PM2.5,630.7,Weaverville-Courthouse,1108,1108
+Trinity,2021-08-14,PM2.5,582.5,Weaverville-Courthouse,1012,1012
+Trinity,2021-08-15,PM2.5,492,Weaverville-Courthouse,832,832
+Tulare,2021-09-14,PM2.5,556.7,Sequoia & Kings Canyon NPs - Ash Mountain,961,961
+Imperial,2022-02-15,PM10,765,Westmorland,679,679
+Imperial,2022-02-21,PM10,866,Westmorland,791,791
+Imperial,2022-05-29,PM10,837,Torres Martinez Reservation,759,759
+Inyo,2022-04-11,PM10,1549,Coso Junction,1551,1551
+Inyo,2022-10-22,PM10,700,Olancha-Well 404,607,607
+Inyo,2022-11-01,PM10,970,Olancha-Well 404,907,907
+Inyo,2022-12-31,PM10,664,Olancha-Well 404,567,567
+Mono,2022-03-13,PM10,839,Mono Shore,761,761
+Mono,2022-04-11,PM10,3216,Mono Shore,3404,3404
+Mono,2022-04-19,PM10,845,Mono Shore,768,768
+Mono,2022-05-06,PM10,7202,Mono Shore,7835,7835
+Mono,2022-05-08,PM10,1998,Mono Shore,2050,2050
+Mono,2022-06-12,PM10,7681,Mono Shore,8368,8368
+Mono,2022-06-13,PM10,825,Mono Shore,746,746
+Mono,2022-06-17,PM10,2753,Mono Shore,2889,2889
+Mono,2022-10-22,PM10,845,Mono Shore,768,768
+Mono,2022-11-01,PM10,2355,Mono Shore,2447,2447
+Riverside,2022-04-11,PM10,748,29 Palms,660,660
+Riverside,2022-05-08,PM10,867,29 Palms,792,792
+Riverside,2022-05-28,PM10,1668,29 Palms,1683,1683
+Riverside,2022-05-29,PM10,1547,29 Palms,1548,1548
+Imperial,2023-04-03,PM10,609,Westmorland,506,506
+Inyo,2023-01-23,PM10,861,Keeler,786,786
+Inyo,2023-02-14,PM10,700,Keeler,607,607
+Inyo,2023-02-21,PM10,701,Olancha-Well 404,608,608
+Inyo,2023-04-03,PM10,627,Olancha-Well 404,526,526
+Mono,2023-05-01,PM10,1495,Mono Shore,1491,1491
+Mono,2023-05-08,PM10,1799,Mono Shore,1829,1829
+Mono,2023-06-19,PM10,924,Mono Shore,856,856
+Riverside,2023-04-13,PM10,748,29 Palms,660,660
+Riverside,2023-04-18,PM10,610,29 Palms,507,507
+Riverside,2023-07-31,PM10,619,29 Palms,517,517
+Shasta,2023-11-02,PM2.5,794.9,Lassen Volcanic NP,1435,1435
