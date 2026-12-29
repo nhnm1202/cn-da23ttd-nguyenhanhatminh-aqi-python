@@ -1,4 +1,4 @@
-"""Kiểm thử những chỗ dễ sai nhất. Mã K01, K02... ứng với Bảng B.1 của báo cáo.
+"""Kiểm thử những chỗ dễ sai nhất. Những ca quan trọng nhất có trong Bảng 3.15 của báo cáo.
 
     python -m unittest kiem_thu          (chạy sau chay_lai_tu_dau.py, vì phần trang web cần mô hình đã học)
 """

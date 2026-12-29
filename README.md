@@ -3,6 +3,9 @@
 Đồ án chuyên ngành. Dự báo điểm AQI và mức chất lượng không khí theo ngày cho 53 county ở California, dùng dữ liệu EPA AirData 2021–2025.
 
 - Sinh viên: Nguyễn Hà Nhật Minh – MSSV 110123264 – Lớp DA23TTD
+- Email: nhnminh1202@gmail.com
+- Điện thoại: 0368356312
+- Giảng viên hướng dẫn: ThS. Ngô Thanh Huy
 
 ## Chạy
 

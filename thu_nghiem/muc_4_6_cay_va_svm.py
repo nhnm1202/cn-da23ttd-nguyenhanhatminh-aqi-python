@@ -4,7 +4,6 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))      # để tìm thấy chung.py
 
-from sklearn.ensemble import HistGradientBoostingRegressor
 from sklearn.pipeline import make_pipeline
 from sklearn.preprocessing import StandardScaler
 from sklearn.svm import SVC, SVR
@@ -24,9 +23,6 @@ def main():
     cach = {"R1": rung_diem()}
     cach |= {f"Cây, sâu {s}, lá {l}": DecisionTreeRegressor(max_depth=s, min_samples_leaf=l, random_state=42) for s, l in BON_CAP}
     cach |= {f"SVM, C = {C}": chuan_hoa(SVR(C=C, cache_size=1500)) for C in (0.1, 1, 10)}
-    # Cùng một loại mô hình, chỉ đổi cách phạt sai số khi học
-    cach |= {f"Tăng cường gradient, phạt {t}": HistGradientBoostingRegressor(loss=l, max_depth=6, min_samples_leaf=20, early_stopping=False, random_state=42)
-             for t, l in (("bình phương", "squared_error"), ("độ lớn", "absolute_error"))}
     doan = {"Mốc": (chon["X2"][:, 0], cham["X2"][:, 0]), "Trung bình (x1 + x2) / 2": (chon["X2"].mean(1), cham["X2"].mean(1))}
     for ten, m in cach.items():
         m.fit(X, hoc["y"])

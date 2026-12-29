@@ -3,7 +3,7 @@
 const $ = id => document.getElementById(id);
 const so = (v, n = 0) => Number(v).toFixed(n).replace('.', ',');
 const ngayViet = t => t.split('-').reverse().join('/');          // 2025-01-07 thành 07/01/2025
-const ngayMay = t => t.trim().split('/').reverse().join('-');
+const ngayMay = t => t.trim().split('/').reverse().map(s => s.padStart(2, '0')).join('-');   // 1/7/2025 thành 2025-07-01
 let TEN_MUC = [];
 const NGUONG = [0, 50, 100, 150, 200, 300, 500];
 const CACH = {
@@ -116,7 +116,7 @@ function veDauVao(khung, kq, aqi) {
     <p class="chu-thich">Mô hình chỉ nhìn hai số này.</p></div>`;
 }
 // 50,4953 thuộc mức Tốt. Nếu hiện 50,50 thì dễ tưởng là Trung bình, nên số sát ngưỡng hiện bốn chữ số.
-const soDiem = v => so(v, v.toFixed(2).endsWith('.50') ? 4 : 2);
+const soDiem = v => so(v, NGUONG.some(n => n && v.toFixed(2) === n + '.50') ? 4 : 2);
 function veBang(khung, kq, dapAn) {
   const co = dapAn && dapAn.aqi !== null;
   const dong = Object.entries(CACH).map(([k, c]) => {
